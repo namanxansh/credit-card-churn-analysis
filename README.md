@@ -10,7 +10,7 @@ and quantifies the business impact in ₹.
 Python | Pandas | XGBoost | SHAP | Streamlit
 
 ## Project Status
-🟡 In Progress — Started March 2026
+🟡 In Progress — Started March 2026, 30
 
 ## Stages
 - [ ] Data Exploration
